@@ -1,5 +1,5 @@
 <?php
-    $carta = ['paella' => 12.50,'gazpacho' => 5.50,'flamenquín' => 9.00,];
+    $carta = ['McNuggets' => 12.50,'Pizza' => 5.50,'Agua' => 9.00,];
 
     $plato = $_GET['plato'] ?? '';
     $cantidad = (int) ($_GET['cantidad'] ?? 0);

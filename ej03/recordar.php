@@ -5,23 +5,12 @@
     }
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (isset($_POST['olvidar'])) {
-            // Borramos la cookie con fecha pasada y el mismo path
-            setcookie('nombre', '', [
-                'expires'  => time() - 3600,
-                'path'     => '/',
-                'httponly' => true,
-                'samesite' => 'Lax',
-            ]);
+            setcookie('nombre', '', ['expires'  => time() - 3600,'path'     => '/','httponly' => true,'samesite' => 'Lax',]);
             $nombre = '';
         } else {
             $nuevoNombre = trim($_POST['nombre'] ?? '');
             if ($nuevoNombre !== '' && mb_strlen($nuevoNombre) <= 30) {
-                setcookie('nombre', $nuevoNombre, [
-                    'expires'  => time() + 7 * 24 * 3600, // 7 días
-                    'path'     => '/',
-                    'httponly' => true,
-                    'samesite' => 'Lax',
-                ]);
+                setcookie('nombre', $nuevoNombre, ['expires'  => time() + 7 * 24 * 3600,'path'     => '/','httponly' => true,'samesite' => 'Lax',]);
                 $nombre = $nuevoNombre;
             }
         }
