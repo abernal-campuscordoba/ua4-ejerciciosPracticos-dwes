@@ -1,0 +1,18 @@
+body { font-family: Calibri, Arial, sans-serif; background: #edf2ea; color: #132229; margin: 0; }
+main { max-width: 460px; margin: 30px auto; background: #fff; padding: 22px 28px; border-radius: 10px; }
+h1 { font-size: 1.35rem; margin-top: 0; }
+label { display: block; margin-top: 12px; font-weight: 600; }
+input[type=text], input[type=email], input[type=password], select, textarea { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #c9d3cc; border-radius: 6px; }
+button { margin-top: 14px; background: #4c7350; color: #fff; border: 0; padding: 8px 16px; border-radius: 6px; cursor: pointer; }
+a { color: #2f6f8f; }
+.error { background: #fbe9e7; color: #8a2d1f; padding: 8px 10px; border-radius: 6px; }
+.ok { background: #e4ebe1; color: #2f5233; padding: 8px 10px; border-radius: 6px; }
+.dato { font-family: Consolas, monospace; background: #f1f4f2; padding: 2px 6px; border-radius: 4px; word-break: break-all; }
+.num { font-size: 2.4rem; font-weight: 700; color: #4c7350; margin: 6px 0; }
+ul.lista { padding-left: 18px; } ul.lista li { margin: 6px 0; }
+form.en-linea { display: inline; } form.en-linea button { margin: 0 0 0 8px; padding: 3px 10px; }
+body.oscuro { background: #132229; }
+body.oscuro main { background: #1d2f37; color: #e6ede8; }
+body.oscuro a { color: #8fb996; }
+body.oscuro .ok { background: #2c4a35; color: #d7e9da; }
+nav { font-size: .9rem; border-bottom: 1px solid #c9d3cc; padding-bottom: 8px; margin-bottom: 14px; }
